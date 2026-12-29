@@ -15,7 +15,7 @@ name                     : "Emir İnan"
 description              : "Emir İnan | Mühendislik Projeleri, Akademik Çalışmalar ve Tasarım Portfolyosu."   # Update this with a general description of your site, this is the default if not overridden by a page
 url: "https://Emir3d.github.io"
 baseurl: "/muhendislik-cv"
-repository               : "academicpages/academicpages.github.io"
+repository               : "Emir3d/muhendislik-cv"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
