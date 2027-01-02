@@ -21,7 +21,7 @@ Choose a material and stack the plies; Orteks calculates stress, failure, buckli
 <div class="eylemler">
   <a class="dugme" href="https://emir3d.github.io/orteks/">Open the app</a>
   <button class="dugme ikincil" type="button" id="dene" aria-expanded="false" data-ac="Try it on this page" data-kapat="Close the demo">Try it on this page</button>
-  <a class="dugme ikincil" href="https://github.com/Emir3d/orteks/releases/latest">Download the offline version</a>
+  <a class="dugme ikincil" href="https://emir3d.github.io/orteks/index.html" download="Orteks.html">Download the offline version</a>
 </div>
 
 <div class="canli" id="canli" hidden></div>

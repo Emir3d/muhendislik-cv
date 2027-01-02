@@ -21,7 +21,7 @@ Malzemeyi seçip katmanları diziyorsunuz; Orteks gerilme, hasar, burkulma ve ti
 <div class="eylemler">
   <a class="dugme" href="https://emir3d.github.io/orteks/">Uygulamayı aç</a>
   <button class="dugme ikincil" type="button" id="dene" aria-expanded="false" data-ac="Bu sayfada dene" data-kapat="Denemeyi kapat">Bu sayfada dene</button>
-  <a class="dugme ikincil" href="https://github.com/Emir3d/orteks/releases/latest">Çevrimdışı sürümü indir</a>
+  <a class="dugme ikincil" href="https://emir3d.github.io/orteks/index.html" download="Orteks.html">Çevrimdışı sürümü indir</a>
 </div>
 
 <div class="canli" id="canli" hidden></div>
