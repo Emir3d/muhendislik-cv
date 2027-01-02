@@ -1,4 +1,5 @@
 ---
+sitemap: false
 permalink: /blog/
 title: "Blog & Makaleler"
 excerpt: "Mühendislik üzerine düşünceler ve güncel yazılar."

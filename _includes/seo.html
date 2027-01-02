@@ -139,9 +139,6 @@
   </script>
 {% endif %}
 
-{% if page.header.image %}
-  <meta property="og:image" content="{% if page.header.image contains "://" %}{{ page.header.image }}{% else %}{{ page.header.image | prepend: "/images/" | prepend: base_path }}{% endif %}">
-{% elsif page.header.overlay_image %}
-  <meta property="og:image" content="{% if page.header.overlay_image contains "://" %}{{ page.header.overlay_image }}{% else %}{{ page.header.overlay_image | prepend: "/images/" | prepend: base_path }}{% endif %}">
-{% endif %}
+{% assign og_gorsel = page.header.og | default: page.header.image | default: page.header.overlay_image | default: "orteks-ana.webp" %}
+<meta property="og:image" content="{% if og_gorsel contains "://" %}{{ og_gorsel }}{% else %}{{ og_gorsel | prepend: "/images/" | prepend: seo_url }}{% endif %}">
 <!-- end Open Graph protocol -->

@@ -1,173 +1,50 @@
 ---
+lang: tr
+ceviri: /en/
 permalink: /
 title: "Mühendisliğe Analitik ve Bütüncül Bir Bakış"
-excerpt: "Analiz, modelleme ve doğrulama temelli mühendislik yaklaşımı"
+excerpt: "Makine mühendisi. Kompozit yapılar, sonlu elemanlar analizi ve mühendislik yazılımı."
 author_profile: false
+classes: genis
 header:
-  overlay_image: https://emir3d.github.io/muhendislik-cv/images/header_bg.png
+  overlay_image: header_bg.webp
   overlay_filter: 0.65
 ---
 
-<style>
-/* =========================================
-   DİL SEÇİCİ (LANGUAGE SWITCHER)
-   ========================================= */
-.lang-switcher {
-  display: flex;
-  justify-content: flex-end;
-  gap: 10px;
-  margin-bottom: 20px;
-}
-
-.lang-btn {
-  padding: 6px 16px;
-  border: 1px solid #3b82f6;
-  border-radius: 50px;
-  text-decoration: none !important;
-  font-weight: 700;
-  font-size: 0.85rem;
-  transition: all 0.3s ease;
-  color: #3b82f6 !important;
-}
-
-.lang-btn.active {
-  background-color: #3b82f6;
-  color: #ffffff !important;
-  box-shadow: 0 4px 10px rgba(59, 130, 246, 0.3);
-}
-
-.lang-btn:hover:not(.active) {
-  background-color: rgba(59, 130, 246, 0.1);
-}
-
-/* =========================================
-   1. GENEL DÜZEN AYARLARI
-   ========================================= */
-
-/* Manifesto Yazısı (Ortalanmış, İtalik) */
-.manifesto {
-  text-align: center;
-  font-size: 1.2rem;
-  font-style: italic;
-  margin: 2rem 0;
-  opacity: 0.9;
-  line-height: 1.6;
-}
-
-/* Ayraç Çizgisi */
-hr.spacer {
-  margin: 3rem 0;
-  border: 0;
-  border-top: 1px solid rgba(128, 128, 128, 0.3);
-}
-
-/* =========================================
-   2. SÜREÇ KUTULARI (Blue Cards Tasarımı)
-   ========================================= */
-.process-wrapper {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-  margin: 2rem 0;
-}
-
-.process-box {
-  flex: 1;
-  min-width: 220px;
-  background-color: #1e293b; /* Koyu Lacivert Arka Plan */
-  color: #ffffff; /* Beyaz Yazı */
-  padding: 2rem 1.5rem;
-  border-radius: 12px; /* Yuvarlak Köşeler */
-  text-align: center; /* Ortalanmış Yazı */
-  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-  border: 1px solid #334155;
-  transition: transform 0.3s ease;
-}
-
-.process-box:hover {
-  transform: translateY(-5px); /* Hoverda hafif kalksın */
-}
-
-/* Mavi Numara Dairesi */
-.p-circle {
-  background-color: #3b82f6; /* Parlak Mavi */
-  color: white;
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: bold;
-  font-size: 1.1rem;
-  margin: 0 auto 15px; /* Ortala ve alt boşluk ver */
-  box-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
-}
-
-.step-title {
-  font-weight: 800;
-  font-size: 1.1rem;
-  margin-bottom: 0.8rem;
-  display: block;
-  color: #fff;
-}
-
-.step-desc {
-  font-size: 0.9rem;
-  color: #cbd5e1; /* Hafif gri metin */
-  line-height: 1.5;
-}
-
-/* =========================================
-   3. ALINTI KUTULARI (Dark Quote Cards)
-   ========================================= */
-.quote-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-}
-
-.quote-item {
-  flex: 1;
-  min-width: 250px;
-  background-color: #172033; /* Çok Koyu Lacivert */
-  padding: 1.5rem;
-  border-radius: 8px;
-  border: 1px solid #334155;
-  color: #e2e8f0;
-  font-family: "Georgia", serif; /* Tırnaklı font (Daha şık) */
-  font-style: italic;
-  font-size: 1rem;
-  line-height: 1.6;
-}
-
-.q-author {
-  display: block;
-  margin-top: 15px;
-  font-family: sans-serif; /* İsim düz font olsun */
-  font-style: normal;
-  font-weight: 700;
-  color: #38bdf8; /* Açık Mavi İsim Rengi */
-  text-transform: uppercase;
-  font-size: 0.85rem;
-  letter-spacing: 1px;
-}
-</style>
-
 <div class="lang-switcher">
-  <a href="/muhendislik-cv/" class="lang-btn active">TR</a>
+  <a href="/muhendislik-cv/" class="lang-btn active" aria-current="true">TR</a>
   <a href="/muhendislik-cv/en/" class="lang-btn">EN</a>
 </div>
 
+<section class="one-cikan">
+  <a href="/muhendislik-cv/orteks/"><img src="/muhendislik-cv/images/orteks-ana.webp" alt="Orteks ana ekranı: 3B katman görünümü ve modüller" width="1440" height="860"></a>
+  <div>
+    <h2 id="orteks">Orteks</h2>
+    <p>Kompozit laminat tasarımı ve analizi için geliştirdiğim uygulama. Katmanları diziyor, gerilme, hasar, burkulma ve titreşim sonuçlarını tarayıcıda alıyorsunuz. Sonuçlarını Ansys ve CalculiX ile karşılaştırdım.</p>
+    <div class="eylemler">
+      <a class="dugme" href="https://emir3d.github.io/orteks/">Uygulamayı aç</a>
+      <a class="dugme ikincil" href="/muhendislik-cv/orteks/">Ayrıntılar ve doğrulama</a>
+    </div>
+  </div>
+</section>
+
+## Seçilmiş çalışmalar
+
+<div class="projects-container">
+  <a href="/muhendislik-cv/portfolio/#proje-1" class="project-card-link"><div class="project-row"><div><span class="row-category">Akademik araştırma</span><h3 class="row-title">Tabakalı ve hibrit kompozit kirişler için burkulma analizi</h3></div><div class="row-arrow" aria-hidden="true">→</div></div></a>
+  <a href="/muhendislik-cv/portfolio/#proje-3" class="project-card-link"><div class="project-row"><div><span class="row-category">TÜBİTAK 2209-A</span><h3 class="row-title">Asansör tasarımı (VİSA SÖR)</h3></div><div class="row-arrow" aria-hidden="true">→</div></div></a>
+  <a href="/muhendislik-cv/portfolio/#proje-4" class="project-card-link"><div class="project-row"><div><span class="row-category">Bitirme tezi</span><h3 class="row-title">Francis tipi türbinlerin tasarımı</h3></div><div class="row-arrow" aria-hidden="true">→</div></div></a>
+</div>
+
+[Bütün projeler](/muhendislik-cv/portfolio/)
+
 <div class="manifesto">
-“Mühendislik, yalnızca bir bileşeni tasarlamak değil; o bileşenin fiziksel dünyadaki davranışını öngörebilme, sınırlarını anlayabilme ve bu davranışı güvenilir biçimde doğrulayabilme disiplinidir.”
+Mühendislik, yalnızca bir bileşeni tasarlamak değil; o bileşenin fiziksel dünyadaki davranışını öngörebilme, sınırlarını anlayabilme ve bu davranışı güvenilir biçimde doğrulayabilme disiplinidir.
 </div>
 
 Bu platformda, mühendisliği geometri odaklı bir faaliyet olarak değil; **analiz, modelleme, doğrulama ve üretilebilirlik** ekseninde ele alan bütüncül bir yaklaşım sunuyorum.
 
 Çalışmalarımda temel amaç; mühendislik problemlerini sezgisel çözümlerden bağımsız olarak, fiziksel prensiplere dayalı ve sayısal olarak doğrulanabilir yöntemlerle değerlendirmektir.
-
-<hr class="spacer">
 
 ## Analiz Tabanlı Mühendislik Yaklaşımı
 
@@ -201,21 +78,15 @@ Modern mühendislik problemleri, yalnızca deneysel yöntemlerle ya da tek boyut
 
 Bu yaklaşım, sistem davranışını daha tasarım aşamasında öngörebilmeyi, kritik sınır koşullarını doğru şekilde tanımlamayı ve mühendislik kararlarını nicel verilere dayandırmayı mümkün kılar.
 
-<hr class="spacer">
-
 ## Sanal Doğrulama ve Sayısal Düşünme
 
 Fiziksel testler mühendislikte vazgeçilmezdir; ancak doğru kurulan sayısal modeller, tasarım güvenilirliğini artırırken zaman ve maliyet açısından önemli avantajlar sağlar.
 
 Bu bağlamda, **Sanal Doğrulama (Virtual Verification)** süreçlerini merkeze alarak, tasarımın fiziksel davranışla tutarlı olmasını hedefliyorum.
 
-<hr class="spacer">
-
 ## Tasarım, Davranış ve Üretilebilirlik İlişkisi
 
 Bir mühendislik çözümünün başarısı, yalnızca teorik doğruluğuyla değil; üretim süreçleriyle olan uyumuyla da belirlenir. Bu nedenle tasarım, analiz ve üretim arasındaki ilişkiyi birbirinden kopuk adımlar olarak değil, tek bir mühendislik sürecinin parçaları olarak değerlendiriyorum.
-
-<hr class="spacer">
 
 ## Mühendislik Vizyonu
 
@@ -236,4 +107,12 @@ Mühendisliği; fiziksel gerçekliği anlamaya çalışan, sayısal araçları b
     “Science can amuse and fascinate us all, but it is engineering that changes the world.”
     <span class="q-author">— Isaac Asimov</span>
   </div>
+</div>
+
+## Son teknik notlar
+
+<div class="notes-grid">
+{% for post in site.posts limit:3 %}
+  <article class="note-card"><a href="{{ post.url | relative_url }}" class="note-link"><span class="note-date">{{ post.date | date: "%d.%m.%Y" }}</span><h3 class="note-title">{{ post.title }}</h3><div class="note-excerpt">{{ post.excerpt | strip_html | truncate: 140 }}</div></a></article>
+{% endfor %}
 </div>

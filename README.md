@@ -9,10 +9,12 @@ Mühendislik projelerimi, sertifikalarımı ve teknik notlarımı topladığım 
 | Bölüm | Dosya |
 | :--- | :--- |
 | Ana sayfa | `_pages/about.md`, `_pages/about-en.md` |
+| Orteks sayfası | `_pages/orteks.md`, `_pages/orteks-en.md` |
 | Portfolyo | `_pages/portfolio.md`, `_pages/portfolio-en.md` |
 | Sertifikalar | `_pages/certificates.md`, `_pages/certificates-en.md` |
 | Teknik notlar | `_posts/` (her yazı bir dosya) |
-| Menü | `_data/navigation.yml` |
+| Menü (Türkçe ve İngilizce) | `_data/navigation.yml` |
+| Renkler ve görünüm | `assets/css/site.css` |
 | Ad, e-posta, bağlantılar | `_config.yml` |
 
 ## Bilgisayarda çalıştırma

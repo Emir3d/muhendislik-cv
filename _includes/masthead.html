@@ -3,19 +3,21 @@
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
-        <button><span class="navicon"></span></button>
+        <button aria-label="{% if page.lang == "en" %}Menu{% else %}Menü{% endif %}"><span class="navicon"></span></button>
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' or page.url == '/index.html' %}selected{% endif %}">
-            <a href="{{ base_path }}/">{{ site.title }}</a>
+          <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' or page.url == '/index.html' or page.url == '/en/' %}selected{% endif %}">
+            <a href="{{ base_path }}/{% if page.lang == "en" %}en/{% endif %}">{{ site.name }}</a>
           </li>
           {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
+            {% assign menu_url = link.url %}{% assign menu_title = link.title %}
+            {% if page.lang == "en" %}{% assign menu_url = link.url_en | default: link.url %}{% assign menu_title = link.title_en | default: link.title %}{% endif %}
+            {% if menu_url contains 'http' %}
               {% assign domain = '' %}
             {% else %}
               {% assign domain = base_path %}
             {% endif %}
-            <li class="masthead__menu-item {% if page.url contains link.url and link.url != '/' %}selected{% endif %}">
-              <a href="{{ domain }}{{ link.url }}">{{ link.title }}</a>
+            <li class="masthead__menu-item {% if page.url contains menu_url and menu_url != '/' %}selected{% endif %}">
+              <a href="{{ domain }}{{ menu_url }}">{{ menu_title }}</a>
             </li>
           {% endfor %}
           <li id="theme-toggle" class="masthead__menu-item persist tail">

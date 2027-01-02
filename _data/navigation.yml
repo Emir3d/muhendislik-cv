@@ -1,19 +1,21 @@
-# KAPTANIN YENİ MENÜ YAPISI
+# Menü. "url" Türkçe sayfalarda, "url_en" İngilizce sayfalarda kullanılır.
 main:
-  - #title: "Ana Sayfa"
-    #url: /
-  
-  - title: "Portfolyo"
-    url: /portfolio/
+  - title: "Orteks"
+    title_en: "Orteks"
+    url: /orteks/
+    url_en: /en/orteks/
 
-  - title: "Certificates"
-    url: /certificates/
-  
-  - title: "Engineering Notes"
+  - title: "Portfolyo"
+    title_en: "Portfolio"
+    url: /portfolio/
+    url_en: /en/portfolio/
+
+  - title: "Mühendislik Notları"
+    title_en: "Notes (Turkish)"
     url: /engineering-notes/
-  
-  - title: "Talks & Teaching"
-    url: /teaching/
-    
-  - title: "Blog"
-    url: /blog/
+    url_en: /engineering-notes/
+
+  - title: "Sertifikalar"
+    title_en: "Certificates"
+    url: /certificates/
+    url_en: /en/certificates/

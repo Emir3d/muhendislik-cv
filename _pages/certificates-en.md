@@ -1,45 +1,12 @@
 ---
+lang: en
+ceviri: /certificates/
 permalink: /en/certificates/
 title: "Certificates & Training"
 excerpt: "Professional qualifications, technical training, and courses."
-author_profile: true
+author_profile: false
+classes: genis
 ---
-
-<style>
-/* 1. SOL MENÜ GİZLEME */
-.author__avatar { display: none !important; }
-
-/* 2. DİL SEÇİCİ */
-.lang-switcher { display: flex; justify-content: flex-end; gap: 10px; margin-bottom: 20px; }
-.lang-btn { padding: 6px 16px; border: 1px solid #3b82f6; border-radius: 50px; text-decoration: none !important; font-weight: 700; font-size: 0.85rem; transition: all 0.3s ease; color: #3b82f6 !important; }
-.lang-btn.active { background-color: #3b82f6; color: #ffffff !important; box-shadow: 0 4px 10px rgba(59, 130, 246, 0.3); }
-.lang-btn:hover:not(.active) { background-color: rgba(59, 130, 246, 0.1); }
-
-/* 3. ANA AYARLAR */
-body, .page__content { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
-
-/* 4. BAŞLIK TASARIMI */
-h3.cert-category { margin-top: 2.5rem; margin-bottom: 1.2rem; font-size: 1.2rem; font-weight: 700; letter-spacing: 0.5px; background: #f1f5f9; border-left: 5px solid #2563eb; padding: 10px 15px; border-radius: 0 6px 6px 0; border-bottom: 1px solid rgba(128, 128, 128, 0.1); color: inherit; }
-
-/* 5. LİSTE YAPISI */
-.cert-list { display: flex; flex-direction: column; gap: 0; margin-bottom: 2rem; }
-.cert-item { display: flex; flex-direction: column; padding: 12px 10px; border-bottom: 1px solid rgba(128, 128, 128, 0.1); transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1); border-left: 3px solid transparent; }
-.cert-item:last-child { border-bottom: none; }
-.cert-name { font-size: 1rem; font-weight: 600; margin-bottom: 3px; display: block; transition: color 0.2s ease; }
-.cert-issuer { font-size: 0.9rem; opacity: 0.85; font-weight: 400; }
-
-.cert-item:hover { background-color: transparent !important; padding-left: 18px; border-left-color: #2563eb; }
-.cert-item:hover .cert-name { color: #2563eb !important; }
-
-/* 6. KOYU MOD UYUMLULUĞU */
-@media (prefers-color-scheme: dark) {
-  h3.cert-category { background: #1e293b; color: #f3f4f6; border-bottom: none; }
-  .cert-item { border-bottom-color: rgba(255,255,255,0.1); }
-  .cert-name { color: #e2e8f0; }
-  .cert-issuer { color: #94a3b8; }
-  .cert-item:hover .cert-name { color: #60a5fa !important; }
-}
-</style>
 
 <div class="lang-switcher">
   <a href="/muhendislik-cv/certificates/" class="lang-btn">TR</a>

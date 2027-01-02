@@ -1,4 +1,5 @@
 ---
+sitemap: false
 permalink: /teaching/
 title: "Talks & Teaching"
 excerpt: "Sunumlar, seminerler ve eğitim materyalleri."

@@ -7,9 +7,9 @@
 # server process.
 
 # Basic Site Settings
-locale                   : "en-US"
+locale                   : "tr-TR"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Emir İnan | Mechanical Engineer"
+title                    : "Emir İnan"
 title_separator          : "-"
 name                     : "Emir İnan"
 description              : "Emir İnan | Mühendislik Projeleri, Akademik Çalışmalar ve Tasarım Portfolyosu."   # Update this with a general description of your site, this is the default if not overridden by a page

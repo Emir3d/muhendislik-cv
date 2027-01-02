@@ -3,17 +3,11 @@ title: "ANSYS Workbench'te Etkili Mesh Stratejileri"
 date: 2024-02-12
 tags: [ANSYS, FEM]
 excerpt: "Sonlu elemanlar analizinde mesh kalitesi, çözümün doğruluğunu doğrudan etkiler."
-# Bu yazı için sol menüyü kapatıyoruz:
+classes: genis
 header:
-  overlay_color: "#333"
-sidebar:
-  nav: false
+  overlay_color: "#13202b"
+author_profile: false
 ---
-
-<style>
-  .author__avatar, .sidebar { display: none !important; }
-  .page__content { width: 100% !important; padding-right: 0 !important; }
-</style>
 
 ## Mesh Kalitesi Neden Önemli?
 
